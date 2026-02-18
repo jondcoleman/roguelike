@@ -27,4 +27,4 @@ gulp.task("js", () => {
 
 gulp.task("build", gulp.series("js", "sass"));
 
-//gulp.task("default", gulp.series("js", "serve"));
+gulp.task("default", gulp.series("js", "serve"));
